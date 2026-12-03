@@ -1,11 +1,11 @@
-$schema: https://api.gitbook.com/openapi.yaml#/components/schemas/GitSyncSiteConfig
+$schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
   title: 大俠立志傳攻略百科
   structure:
     - type: space
       key: guide
-      default: true
       title: 大俠立志傳完整攻略
       path: guide
+      default: true
       content:
         directory: ./
