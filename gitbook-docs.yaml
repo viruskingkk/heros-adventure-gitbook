@@ -4,6 +4,7 @@ site:
   structure:
     - type: space
       key: guide
+      default: true
       title: 大俠立志傳完整攻略
       path: guide
       content:
