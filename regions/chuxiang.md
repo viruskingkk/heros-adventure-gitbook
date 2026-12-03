@@ -1,0 +1,14 @@
+# 楚襄城
+
+建議先客棧、武館，再處理髒街及衙門。
+
+| 地點 | 任務 |
+|---|---|
+| 福臨客棧 | 傳聞、英雄會、吊墜線索 |
+| 武館／衙門 | 英雄會預選及正式挑戰 |
+| 髒街 | [失物](../quests/street.md)、[江南怪](../characters/jiangnan.md)、午時拍賣 |
+| 武備庫 | [軍糧](../quests/grain.md)、[楊幺兒](../characters/yang-yaoer.md) |
+| 衙門牢房 | 李樂雅 |
+| 白雲觀 | 白雲風波 |
+
+英雄會冠軍有助 DLC 觸發，參看[清風遺痕](../dlc/qingfeng.md)。[來源](https://www.taptap.cn/moment/586751952184936829)。

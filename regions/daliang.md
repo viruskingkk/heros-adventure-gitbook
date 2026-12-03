@@ -1,0 +1,13 @@
+# 大梁城
+
+| 地點 | 事件 |
+|---|---|
+| 珠光寶氣樓 | [家園](../home/README.md)、拍賣 |
+| 衙門 | [判案](../quests/verdict.md) |
+| 浮雲客棧 | 攜10貫打聽夜摩坊 |
+| 市集 | 限時 NPC 與 DLC 事件 |
+| 擂台 | 挑戰與比武招親 |
+| 回春堂 | 醫療及老人支線 |
+| 繁花似錦樓旁 | [宋玉書／清風遺痕](../dlc/qingfeng.md) |
+
+限時事件優先、戰鬥前存檔。其他支線的精確條件逐項待查。[來源](https://heros-adventure-wiki.xd.cn/zhongzhou-gonglue)。

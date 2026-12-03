@@ -1,0 +1,18 @@
+# 西南與萬獸山莊
+
+```mermaid
+flowchart TD
+ A[通過鎮西關] --> B[荒廢庭院]
+ B --> C[大地圖遇山莊弟子]
+ C --> D[萬獸山莊]
+ D --> E[求醫與藥引]
+ E --> F[花海與後續任務]
+ F --> G[白靈山山神事件]
+ G --> H[返回正殿見康復的唐太君]
+ H --> I[白牟澤前置之一]
+```
+
+荒廢庭院涉及妙音坊、九黎部落關係。若要兼顧兩邊，先查互斥條件，不預設必須幫一方。竹林藥引支線可獲天罡飛龍杖。完成白靈山後務必回正殿見唐太君。
+[東南](southeast.md) · [唐太君](../characters/tang-tai-jun.md) · [清風遺痕](../dlc/qingfeng.md) · [獸語](../life/README.md)。
+
+來源：[西南攻略](https://heros-adventure-wiki.xd.cn/xinan-gonglue)、[兩派分歧](https://heros-adventure-wiki.xd.cn/xinan-gonglue-fenqi)。
