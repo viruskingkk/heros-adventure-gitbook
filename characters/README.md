@@ -134,3 +134,7 @@
 ## 武學與配裝速查
 
 [劍](../skills/swords.md) · [刀](../skills/blades.md) · [長兵](../skills/polearms.md) · [拳掌](../skills/fists.md) · [短兵](../skills/short.md) · [音律](../skills/music.md) · [內功](../skills/internal.md)。以上優先按原生武學而非通用輸出模板選屬性。
+
+## 邀請流程
+
+[角色邀請入隊流程圖](recruit-flow.md) · [場景流程](../regions/flows.md)。

@@ -14,3 +14,16 @@
 ## 補充區域
 
 [西域地區](western.md) · [燕雲地區](yanyun.md) · [全角色分區](../characters/README.md)。
+
+## 流程圖導航
+
+[全場景推薦路線](flows.md)
+
+- [無名地區：開局、破廟、村莊、迷蹤林](flow-nameless.md)
+- [襄樊：楚襄城、髒街、軍糧與英雄會](flow-chuxiang.md)
+- [中州：大梁城、擂台、夜摩坊與家園](flow-daliang.md)
+- [吳越：霖安城、群芳館、開化塔](flow-linan.md)
+- [西南：荒廢庭院、萬獸山莊、妙音坊與九黎](flow-southwest.md)
+- [東南：梅山道、梅關驛、凰木港與柴王審判](flow-southeast.md)
+- [西域：玉門關、長安客棧、聖火宗、冷皮幫](flow-western.md)
+- [燕雲：錦陽關、龍脈寶藏與冰心湖](flow-yanyun.md)

@@ -12,3 +12,7 @@
 | 白雲觀 | 白雲風波 |
 
 英雄會冠軍有助 DLC 觸發，參看[清風遺痕](../dlc/qingfeng.md)。[來源](https://www.taptap.cn/moment/586751952184936829)。
+
+## 場景建議順序
+
+[襄樊：楚襄城、髒街、軍糧與英雄會流程圖](flow-chuxiang.md) · [全場景導覽](flows.md)。

@@ -16,3 +16,7 @@ flowchart TD
 [東南](southeast.md) · [唐太君](../characters/tang-tai-jun.md) · [清風遺痕](../dlc/qingfeng.md) · [獸語](../life/README.md)。
 
 來源：[西南攻略](https://heros-adventure-wiki.xd.cn/xinan-gonglue)、[兩派分歧](https://heros-adventure-wiki.xd.cn/xinan-gonglue-fenqi)。
+
+## 場景建議順序
+
+[西南：荒廢庭院、萬獸山莊、妙音坊與九黎流程圖](flow-southwest.md) · [全場景導覽](flows.md)。

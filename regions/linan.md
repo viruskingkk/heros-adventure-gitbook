@@ -12,3 +12,7 @@
 | 公告板 | 謎題尋寶 |
 
 [葉銀瓶](../characters/ye-yinping.md) · [顧傾城](../characters/gu-qingcheng.md) · [全收集](../collection/README.md) · [來源](https://heros-adventure-wiki.xd.cn/wuyue-gonglue)。
+
+## 場景建議順序
+
+[吳越：霖安城、群芳館、開化塔流程圖](flow-linan.md) · [全場景導覽](flows.md)。

@@ -8,3 +8,7 @@
 - 花四娘：支援與家園候選。
 
 [獸語](../life/README.md) · [角色](../characters/README.md) · [家園](../home/README.md) · [新手攻略來源](https://heros-adventure-wiki.xd.cn/xinshourumen)。
+
+## 場景建議順序
+
+[無名地區：開局、破廟、村莊、迷蹤林流程圖](flow-nameless.md) · [全場景導覽](flows.md)。
