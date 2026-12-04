@@ -26,14 +26,14 @@
 | [李三](li-san.md) | 機動控場 | 敏捷／臂力 | 正房候補 |
 | [李樂雅](li-leya.md) | 音律控場 | 敏捷／體質 | 正房候補 |
 | [絳紫煙](jiang-ziyan.md) | 異常控場 | 敏捷／體質 | 華清泉 |
-| [楊幺兒](yang-yaoer.md) | 長兵輸出 | 臂力／敏捷 | 主隊 |
+| [楊幺兒](yang-yaoer.md) | 長兵輸出 | 敏捷／臂力 | 主隊 |
 | [江南怪](jiangnan.md) | 拳掌／機關 | 臂力／敏捷 | 主隊或天工坊候補 |
 | [邋遢張](lata-zhang.md) | 持久近戰 | 體質／臂力 | 悟道碑林專屬 |
 | [長春子](changchunzi.md) | 劍系輸出 | 臂力／敏捷 | 與邋遢張同房 |
 | [重陽子](chongyangzi.md) | 高階前排 | 體質／臂力 | 依面板或主隊 |
 | [葉雲](ye-yun.md) | 長兵主輸出 | 臂力／敏捷 | 與葉銀瓶同房 |
-| [葉銀瓶](ye-yinping.md) | 長兵輸出 | 臂力／敏捷 | 主隊或與葉雲同房 |
-| [韓紅玉](han-hongyu.md) | 近戰輸出 | 臂力／敏捷 | 珍寶閣專屬 |
+| [葉銀瓶](ye-yinping.md) | 長兵輸出 | 敏捷／臂力 | 主隊或與葉雲同房 |
+| [韓紅玉](han-hongyu.md) | 近戰輸出 | 敏捷／臂力 | 珍寶閣專屬 |
 | [孔一刀](kong-yidao.md) | 刀系輸出 | 臂力／體質 | 珍寶閣專屬 |
 
 ## 中州地區
@@ -45,7 +45,7 @@
 | [書狂](shu-kuang.md) | 原生輸出 | 臂力／敏捷 | 琴棋書畫羈絆 |
 | [畫痴](hua-chi.md) | 機動支援 | 敏捷／體質 | 琴棋書畫羈絆 |
 | [蔡元常](cai-yuanchang.md) | 宗師輸出 | 臂力／體質 | 珍寶閣候補 |
-| [凌夢蝶](ling-mengdie.md) | 自由輸出／控場 | 臂力／敏捷 | 悟道碑林專屬 |
+| [凌夢蝶](ling-mengdie.md) | 自由輸出／控場 | 敏捷／臂力 | 悟道碑林專屬 |
 | [凌鴻軒](ling-hongxuan.md) | 近戰輸出 | 臂力／體質 | 待命 |
 | [蔡攸之](cai-youzhi.md) | 機動輸出 | 敏捷／臂力 | 悟道碑林專屬 |
 | [癩頭癲](laitoudian.md) | 拳掌前排 | 體質／臂力 | 與釋嗔同房 |
@@ -60,7 +60,7 @@
 | [蕭元霸](xiao-yuanba.md) | 重型輸出 | 臂力／體質 | 主隊 |
 | [完顏亮](wanyan-liang.md) | 機動輸出 | 敏捷／臂力 | 悟道碑林專屬 |
 | [一枝花](yi-zhihua.md) | 異常／機動 | 敏捷／體質 | 華清泉 |
-| [庖春秋](pao-chunqiu.md) | 刀系主輸出 | 臂力／敏捷 | 藥膳房專屬 |
+| [庖春秋](pao-chunqiu.md) | 刀系主輸出 | 敏捷／臂力 | 藥膳房專屬 |
 | [福箐郡主](fuqing.md) | 重型輸出 | 臂力／體質 | 華清泉 |
 | [沈無欺](shen-wuqi.md) | 機動輸出 | 敏捷／臂力 | 正房候補 |
 | [穆再興](mu-zaixing.md) | 長兵輸出 | 臂力／敏捷 | 主隊 |
@@ -130,3 +130,7 @@
 | [廖月龍](liao-yuelong.md) | 近戰輸出 | 臂力／敏捷 | 天工坊候補 |
 
 來源：[Wiki 伙伴與結緣速查](https://heros-adventure-wiki.xd.cn/huobanyujieyuan)（CC BY-SA 3.0）、[巴哈全隊友評價上](https://forum.gamer.com.tw/C.php?bsn=76900&snA=860)、[下](https://forum.gamer.com.tw/C.php?bsn=76900&snA=1722)、[2026-08 隊友事件](https://www.gamersky.com/handbook/202608/2188882.shtml)。巴哈心得不是官方數值。
+
+## 武學與配裝速查
+
+[劍](../skills/swords.md) · [刀](../skills/blades.md) · [長兵](../skills/polearms.md) · [拳掌](../skills/fists.md) · [短兵](../skills/short.md) · [音律](../skills/music.md) · [內功](../skills/internal.md)。以上優先按原生武學而非通用輸出模板選屬性。

@@ -12,7 +12,7 @@
 | 定位 | 音律控場 |
 | 主加點 | **敏捷** |
 | 次加點 | 體質 |
-| 外功與內功 | 驚鴻一夢曲、焦尾、集氣內功 |
+| 外功與內功 | 原生琴法、焦尾、內力與集氣 |
 | 入隊／收集入口 | 群芳館解謎後妙音坊；可結緣 |
 | 家園分配 | 與付瑤琴魚薇兒羈絆 |
 
@@ -27,3 +27,9 @@
 **狀態：** 角色收錄來源為區域速查表；加點和家園是編輯推薦，不是唯一解。入隊細節、技能名稱或專屬事件未逐一核實的以來源及遊戲內提示為準。臨時／永久／正式入隊不等於都能入駐家園。
 
 [五維與丹藥](attributes.md) · [角色總覽](README.md) · [區域](../regions/southwest.md) · [武學](../skills/README.md) · [裝備](../equipment/README.md) · [家園](../home/README.md) · [入隊與絕招參考](https://www.gamersky.com/handbook/202608/2188882.shtml) · [Wiki 角色入口](https://heros-adventure-wiki.xd.cn/huobanyujieyuan)
+
+## v0.4 武學及配裝校訂
+
+音律主看內力與專屬值，敏捷提高先手。焦尾需樂器40、福緣3。驚鴻一夢曲譜為任務道具，勿直接視為可修煉武學。
+
+[武學](../skills/music.md) · [武器](../equipment/music.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
