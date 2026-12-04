@@ -45,7 +45,7 @@ A[入荒廢庭院] --> B{選項}
  G -->|否| I[補收其他四色]
 ```
 
-幫妙音坊可向老婦取得黃色寶珠；另可打撈殘血刺。神女廟獎勵含廣袖流仙裙圖紙、清心玉女掌、玉女劍法。[防具](../equipment/armor.md) · [西南來源](https://heros-adventure-wiki.xd.cn/xinan-gonglue)。
+全收集建議幫妙音坊，勝後找老婦取得黃色寶珠。若選另兩項，攻略記載可擊殺取得；玩家實測老婦禁止暗取，先留檔，優先考慮讀檔改選。另可打撈殘血刺。詳見[荒廢庭院](map/southwest/02.md)。神女廟獎勵含廣袖流仙裙圖紙、清心玉女掌、玉女劍法。[防具](../equipment/armor.md) · [西南來源](https://heros-adventure-wiki.xd.cn/xinan-gonglue)。
 
 ## 萬獸山莊客房等待
 ```mermaid
