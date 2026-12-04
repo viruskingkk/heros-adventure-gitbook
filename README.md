@@ -1,6 +1,6 @@
 # 大俠立志傳｜江湖攻略百科
 
-繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.2：已查核部分重點劇情，並非全遊戲完整圖鑑。**
+繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.3：全角色速查名單已建置，詳細劇情及全裝備仍持續校訂。**
 
 ## 快速入口
 - [主線與結局](main/README.md) · [支線與選項](quests/README.md) · [區域](regions/README.md)
@@ -22,3 +22,7 @@ flowchart TD
 ```
 
 **最優先提醒**：[白牟澤分歧](dlc/qingfeng.md) 之前先檢查唐太君和東南地區；[葉銀瓶判案](quests/verdict.md) 判錯會影響入隊。各項養成推薦為編輯建議，不等於遊戲固定效果。見[查核規範](meta/README.md)。
+
+## 角色養成專區
+
+[全角色獨立頁](characters/README.md) · [加點攻略](characters/attributes.md) · [家園配置與羈絆](home/README.md)。
