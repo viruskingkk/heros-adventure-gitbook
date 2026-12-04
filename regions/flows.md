@@ -32,6 +32,8 @@ A[無名地區] --> B[楚襄城]
 
 ## 重要場景與其他流程
 
+[特殊場景速查：夜摩坊、尋寶、荒廢庭院、神女廟、藏經樓、家園、劍閣](hotspots.md)
+
 - [家園人物配置](../home/README.md)
 - [勤王救駕及楚襄圍城](../main/rescue-siege.md)
 - [浮屠寺與大理寺](../main/temple-court.md)

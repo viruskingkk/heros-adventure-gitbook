@@ -22,6 +22,7 @@
     * [東南：梅山道、梅關驛、凰木港與柴王審判](regions/flow-southeast.md)
     * [西域：玉門關、長安客棧、聖火宗、冷皮幫](regions/flow-western.md)
     * [燕雲：錦陽關、龍脈寶藏與冰心湖](regions/flow-yanyun.md)
+    * [特殊場景流程速查](regions/hotspots.md)
   * [無名地區](regions/nameless.md)
   * [楚襄城](regions/chuxiang.md)
   * [大梁城](regions/daliang.md)

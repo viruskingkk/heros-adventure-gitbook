@@ -33,3 +33,7 @@
 梨花槍法偏敏捷，梨花槍配套與勇氣增傷；保留梨花奧義。
 
 [武學](../skills/polearms.md) · [武器](../equipment/polearms.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 邀請入隊流程圖
+
+[重點角色邀請流程](recruit-flow.md) · [區域建議流程](../regions/flows.md)。

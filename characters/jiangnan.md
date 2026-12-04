@@ -33,3 +33,7 @@
 通天手搭雷霆萬鈞、鬥志昂揚，臂力輸出。
 
 [武學](../skills/fists.md) · [武器](../equipment/fists.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 邀請入隊流程圖
+
+[重點角色邀請流程](recruit-flow.md) · [區域建議流程](../regions/flows.md)。

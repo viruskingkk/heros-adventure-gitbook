@@ -33,3 +33,7 @@
 音律主看內力與專屬值，敏捷提高先手。焦尾需樂器40、福緣3。驚鴻一夢曲譜為任務道具，勿直接視為可修煉武學。
 
 [武學](../skills/music.md) · [武器](../equipment/music.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 邀請入隊流程圖
+
+[重點角色邀請流程](recruit-flow.md) · [區域建議流程](../regions/flows.md)。
