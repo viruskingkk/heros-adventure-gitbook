@@ -11,3 +11,7 @@
 
 完整品階、數值及武器圖鑑尚待逐件驗證。配裝先滿足武學限制，再依集氣、生存、傷害比較。
 [角色](../characters/README.md) · [武學](../skills/README.md)。
+
+## 配裝決策
+
+主輸出先比攻擊與武學相容性；控場先比集氣、命中和狀態；前排比較減傷與生命。不要只依品階選擇。天工坊可大幅提高裝備主屬性，先看[家園加成](../home/README.md)。完整逐件數值可從[Wiki 武器與裝備入口](https://heros-adventure-wiki.xd.cn/start)及[成就取得條件](https://heros-adventure-wiki.xd.cn/tujianchegjiu)查詢。各角色配裝方向見[角色圖鑑](../characters/README.md)。

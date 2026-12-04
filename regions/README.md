@@ -10,3 +10,7 @@
 | 東南 | [梅山道與柴王線](southeast.md) |
 
 [主線](../main/README.md) · [支線](../quests/README.md) · [全收集](../collection/README.md)。
+
+## 補充區域
+
+[西域地區](western.md) · [燕雲地區](yanyun.md) · [全角色分區](../characters/README.md)。

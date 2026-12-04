@@ -13,3 +13,7 @@
 
 推薦配隊：一個主輸出外功、一套可相容的生存內功，再補控場與續航；依實際屬性限制和武學格數配置。
 [武學完整資料入口](https://heros-adventure-wiki.xd.cn/martial-arts) · [角色](../characters/README.md) · [裝備](../equipment/README.md) · [門派](../sects/README.md)。
+
+## 流派選擇與進階
+
+[五維加點](../characters/attributes.md)先決定輸出、控制、承傷，再按角色原生武學與天賦選秘籍。切換流派需核實修練限制；DLC 合成功法另外查[功法圖鑑](https://heros-adventure-wiki.xd.cn/martial-arts)。完整逐本資料尚未匯入；不把推薦寫成固定習得條件。

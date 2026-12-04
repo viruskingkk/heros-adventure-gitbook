@@ -112,6 +112,7 @@
 * [家園管理與人物安排](home/README.md)
 * [獸語與生活技能](life/README.md)
 * [全收集與尋寶](collection/README.md)
+  * [十二獸環](collection/beast-rings.md)
 * [DLC 攻略](dlc/README.md)
   * [清風遺痕｜白牟澤與張立](dlc/qingfeng.md)
 * [查核與維護規範](meta/README.md)
