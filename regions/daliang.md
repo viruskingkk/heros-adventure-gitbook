@@ -11,3 +11,5 @@
 | 繁花似錦樓旁 | [宋玉書／清風遺痕](../dlc/qingfeng.md) |
 
 限時事件優先、戰鬥前存檔。其他支線的精確條件逐項待查。[來源](https://heros-adventure-wiki.xd.cn/zhongzhou-gonglue)。
+
+[不動山](../equipment/armor.md) 是甲級防具，非武功。登基前先完成郡主結緣。[不可逆](../quests/missables.md)。

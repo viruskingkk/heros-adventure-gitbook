@@ -12,7 +12,7 @@ flowchart TD
  H --> I[白牟澤前置之一]
 ```
 
-荒廢庭院涉及妙音坊、九黎部落關係。若要兼顧兩邊，先查互斥條件，不預設必須幫一方。竹林藥引支線可獲天罡飛龍杖。完成白靈山後務必回正殿見唐太君。
+荒廢庭院涉及妙音坊、九黎部落關係。若要兼顧兩邊，先查互斥條件，不預設必須幫一方。天罡飛龍杖為萬獸山莊救治唐太君後相關長兵武學，非武器；見[長兵](../skills/polearms.md)。完成白靈山後務必回正殿見唐太君。
 [東南](southeast.md) · [唐太君](../characters/tang-tai-jun.md) · [清風遺痕](../dlc/qingfeng.md) · [獸語](../life/README.md)。
 
 來源：[西南攻略](https://heros-adventure-wiki.xd.cn/xinan-gonglue)、[兩派分歧](https://heros-adventure-wiki.xd.cn/xinan-gonglue-fenqi)。

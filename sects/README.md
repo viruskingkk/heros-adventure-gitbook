@@ -40,3 +40,10 @@
 - [琅琊劍閣](sword-sect.md)
 - [釋法寺](buddhist.md)
 - [葉家軍](ye-army.md)
+
+## 追加分頁
+
+- [道玄宗：三城事件與日常](taoist.md)
+- [儒聖館：入館、治病與短兵](confucian.md)
+- [神捕門：入門與洛千雪](constables.md)
+- [燕子窩：入門、密室與華青青](swallows.md)
