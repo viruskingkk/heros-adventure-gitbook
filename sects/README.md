@@ -34,3 +34,9 @@
 | 可加入陣營 | 葉家軍、將軍府、燕雲鐵軍 | 陣營主線 |
 
 另有珠光寶氣樓、夜摩坊、繁花似錦樓、摸金門、髒街、虎威鏢局等支線勢力，並非都可拜入。[門派來源](https://heros-adventure-wiki.xd.cn/menpaishili) · [各門派流程入口](https://heros-adventure-wiki.xd.cn/gonglve) · [角色互斥](../characters/recruitment.md)。
+
+## v0.4 詳細攻略
+
+- [琅琊劍閣](sword-sect.md)
+- [釋法寺](buddhist.md)
+- [葉家軍](ye-army.md)

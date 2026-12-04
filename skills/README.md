@@ -16,4 +16,14 @@
 
 ## 流派選擇與進階
 
-[五維加點](../characters/attributes.md)先決定輸出、控制、承傷，再按角色原生武學與天賦選秘籍。切換流派需核實修練限制；DLC 合成功法另外查[功法圖鑑](https://heros-adventure-wiki.xd.cn/martial-arts)。完整逐本資料尚未匯入；不把推薦寫成固定習得條件。
+[五維加點](../characters/attributes.md)先決定輸出、控制、承傷，再按角色原生武學與天賦選秘籍。切換流派需核實修練限制；DLC 合成功法另外查[功法圖鑑](https://heros-adventure-wiki.xd.cn/martial-arts)。已補六大外功與內功分頁，尚未收齊全部；不把推薦寫成固定習得條件。
+
+## v0.4 詳細攻略
+
+- [劍法取得與養成](swords.md)
+- [刀法取得與養成](blades.md)
+- [長兵槍棍取得與養成](polearms.md)
+- [拳掌指法取得與養成](fists.md)
+- [短兵匕首扇筆取得與養成](short.md)
+- [音律琴簫琵琶取得與養成](music.md)
+- [內功與絕招](internal.md)

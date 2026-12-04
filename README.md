@@ -1,6 +1,6 @@
 # 大俠立志傳｜江湖攻略百科
 
-繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.3：全角色速查名單已建置，詳細劇情及全裝備仍持續校訂。**
+繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.4：主線分歧、六大武學、武器、防具與圖紙擴充；全圖鑑仍待補齊。**
 
 ## 快速入口
 - [主線與結局](main/README.md) · [支線與選項](quests/README.md) · [區域](regions/README.md)
@@ -26,3 +26,7 @@ flowchart TD
 ## 角色養成專區
 
 [全角色獨立頁](characters/README.md) · [加點攻略](characters/attributes.md) · [家園配置與羈絆](home/README.md)。
+
+## 劇情與收集
+
+[不可逆清單](quests/missables.md) · [勤王救駕](main/rescue-siege.md) · [大理寺](main/temple-court.md) · [紅顏劫](main/final-conflicts.md) · [內功](skills/internal.md) · [五色寶珠](equipment/armor.md) · [玉璽](equipment/accessories.md)。

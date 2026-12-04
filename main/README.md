@@ -22,3 +22,9 @@ flowchart TD
 | 收束 | [結局索引](endings.md)、[DLC](../dlc/README.md) |
 
 來源：[主線 Wiki](https://heros-adventure-wiki.xd.cn/zhuxian-gonglue)、[新手入門](https://heros-adventure-wiki.xd.cn/xinshourumen)。
+
+## v0.4 詳細攻略
+
+- [勤王救駕與楚襄兵禍](rescue-siege.md)
+- [浮屠寺、登基與大理寺](temple-court.md)
+- [九流門、紅顏劫與終局](final-conflicts.md)
