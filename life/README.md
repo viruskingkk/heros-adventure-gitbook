@@ -15,3 +15,7 @@ flowchart TD
 ```
 
 採礦、伐木、醫術、製造、機關等逐項待查。來源：[能力提升](https://heros-adventure-wiki.xd.cn/nenglitisheng) · [特殊道具](https://heros-adventure.wikidot.com/teshudaoju) · [西南](../regions/southwest.md) · [家園](../home/README.md)。
+
+## 寵物專區
+
+[動物收服及各寵物流程](../pets/README.md) · [馴獸升級](../pets/training.md) · [培養與後山](../pets/builds.md)。

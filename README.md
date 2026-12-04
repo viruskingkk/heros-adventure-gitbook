@@ -1,6 +1,6 @@
 # 大俠立志傳｜江湖攻略百科
 
-繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.5：全場景建議流程與重點角色邀請流程；全圖鑑仍待補齊。**
+繁體中文遊戲知識庫，收錄本體及 DLC 的路線、選擇、收集與角色養成。**v0.6：新增寵物收服、馴獸與家園配置專區；全圖鑑仍待補齊。**
 
 ## 快速入口
 - [主線與結局](main/README.md) · [支線與選項](quests/README.md) · [區域](regions/README.md)
@@ -34,3 +34,7 @@ flowchart TD
 ## 流程圖專區
 
 [八大區域及場景建議流程](regions/flows.md) · [角色邀請入隊](characters/recruit-flow.md)。
+
+## 寵物與動物收服
+
+[寵物總覽及收服流程](pets/README.md) · [馴獸升級](pets/training.md) · [寵物養成及後山](pets/builds.md)。

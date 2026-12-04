@@ -42,3 +42,7 @@ flowchart TD
 ```
 
 [逐人家園候選](../characters/README.md) · [五維](../characters/attributes.md) · [羈絆與配置參考](https://heros-adventure-wiki.xd.cn/jiayuan) · [官方正式版家園介紹](https://forum.gamer.com.tw/C.php?bsn=76900&snA=777)。推薦為可調整方案，不保證未滿級設施達到250。
+
+## 寵物專區
+
+[動物收服及各寵物流程](../pets/README.md) · [馴獸升級](../pets/training.md) · [培養與後山](../pets/builds.md)。

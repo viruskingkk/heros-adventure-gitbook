@@ -43,3 +43,7 @@ A[無名地區] --> B[楚襄城]
 - [不可逆選項](../quests/missables.md)
 
 來源：[Wiki區域攻略導航](https://heros-adventure-wiki.xd.cn/gonglve) · [巴哈玩家收集路線](https://forum.gamer.com.tw/search.php?bsn=76900&q=%E9%81%8A%E6%88%B2%E6%94%BB%E7%95%A5&type=tag)。
+
+## 寵物專區
+
+[動物收服及各寵物流程](../pets/README.md) · [馴獸升級](../pets/training.md) · [培養與後山](../pets/builds.md)。

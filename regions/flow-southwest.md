@@ -33,3 +33,7 @@ A[入山莊 善者不來] --> B[求醫問藥]
 先查[西南攻略](southwest.md)、[唐婉兒](../characters/tang-waner.md)、[顧傾城](../characters/gu-qingcheng.md)、[苗彩蝶](../characters/miao-caidie.md)。要救張立須在白牟澤前完成指定前置；唐太君康復後進三城可觸發聲名狼藉，若走葉家軍東南線先不要完成。
 
 [返回區域攻略](southwest.md) · [全場景導覽](flows.md) · [角色邀請](../characters/recruit-flow.md) · [來源](https://heros-adventure-wiki.xd.cn/xinan-gonglue)（CC BY-SA 3.0）。
+
+## 寵物專區
+
+[動物收服及各寵物流程](../pets/README.md) · [馴獸升級](../pets/training.md) · [培養與後山](../pets/builds.md)。
