@@ -16,3 +16,7 @@
 ## 場景建議順序
 
 [吳越：霖安城、群芳館、開化塔流程圖](flow-linan.md) · [全場景導覽](flows.md)。
+
+## 乙級謎題尋寶
+
+[霖安城三段線索及挖掘位置](../collection/treasure-linan.md) · [三城羊皮地圖](../collection/treasure-three-cities.md)。

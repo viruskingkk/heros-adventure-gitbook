@@ -17,3 +17,7 @@
 ## 場景建議順序
 
 [中州：大梁城、擂台、夜摩坊與家園流程圖](flow-daliang.md) · [全場景導覽](flows.md)。
+
+## 乙級謎題尋寶
+
+[大梁城三段線索及挖掘位置](../collection/treasure-daliang.md) · [三城羊皮地圖](../collection/treasure-three-cities.md)。

@@ -8,7 +8,7 @@
 | [群芳館解謎](courtesan.md) | 霖安 | 顧傾城與妙音坊 |
 | [白牟澤](../dlc/qingfeng.md) | 中州 DLC | 甲級武學與角色存亡 |
 | [家園解鎖](../home/README.md) | 大梁 | 名聲前置 |
-| [尋寶](../collection/README.md) | 三城 | 區分兩種藏寶任務 |
+| [三城乙級謎題尋寶](../collection/treasure-three-cities.md) | 三城 | 區分兩種藏寶任務 |
 
 標記：**推薦**＝編輯建議；**不可逆**＝可能封鎖獎勵；**待查**＝未核實，禁止當成確定攻略。[區域總覽](../regions/README.md)。
 

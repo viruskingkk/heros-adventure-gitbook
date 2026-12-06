@@ -16,3 +16,7 @@
 ## 場景建議順序
 
 [襄樊：楚襄城、髒街、軍糧與英雄會流程圖](flow-chuxiang.md) · [全場景導覽](flows.md)。
+
+## 乙級謎題尋寶
+
+[楚襄城三段線索及挖掘位置](../collection/treasure-chuxiang.md) · [三城羊皮地圖](../collection/treasure-three-cities.md)。
