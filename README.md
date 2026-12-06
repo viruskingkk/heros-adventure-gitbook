@@ -38,3 +38,7 @@ flowchart TD
 ## 寵物與動物收服
 
 [寵物總覽及收服流程](pets/README.md) · [馴獸升級](pets/training.md) · [寵物養成及後山](pets/builds.md)。
+
+## 女性角色結緣專區
+
+[25位女性角色結緣](romance/README.md) · [三生石](romance/stones.md) · [西南分歧](romance/southwest.md)。

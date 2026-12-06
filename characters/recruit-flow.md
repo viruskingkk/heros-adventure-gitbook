@@ -114,3 +114,7 @@ A[DLC 法場行刑] --> B[女鬼索命]
 [85位角色索引](README.md) · [互斥與結緣](recruitment.md) · [場景路線](../regions/flows.md)。其餘角色的精確入隊圖尚待逐人核對；不以模板假裝個別條件已查證。
 
 來源：[2026隊友事件](https://www.gamersky.com/handbook/202608/2188882.shtml) · [Wiki攻略導航](https://heros-adventure-wiki.xd.cn/gonglve)。
+
+## 女性結緣
+
+[25位女性角色結緣流程](../romance/README.md) · [三生石](../romance/stones.md) · [西南分歧](../romance/southwest.md)。

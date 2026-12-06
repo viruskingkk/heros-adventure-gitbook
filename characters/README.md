@@ -138,3 +138,7 @@
 ## 邀請流程
 
 [角色邀請入隊流程圖](recruit-flow.md) · [場景流程](../regions/flows.md)。
+
+## 女性結緣
+
+[25位女性角色結緣流程](../romance/README.md) · [三生石](../romance/stones.md) · [西南分歧](../romance/southwest.md)。

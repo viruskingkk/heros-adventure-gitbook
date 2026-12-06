@@ -23,3 +23,7 @@
 ## v0.6
 
 新增18種寵物型態（17篇個別攻略）、一般收服、馴獸升級及後山配置。逐一對照Wiki寵物頁及巴哈、舊版攻略補充；舊版速度及直接交涉門檻有差異，以遊戲面板確認。未進行遊戲實測。外部連結新分頁由GitBook網站設定控制，非Markdown可保證。
+
+## v0.7
+
+25位結緣流程與西南分歧，圖內 Mermaid href 及圖下 Markdown 入口；圖內功能取決於 GitBook 渲染與安全設定，未降低安全等級。外部連結新分頁須在站台 Customize → Configure → External links → In a new tab 設定。依 Wiki CC BY-SA 3.0 及玩家心得整理，未實測。
