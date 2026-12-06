@@ -16,7 +16,18 @@ A[苗彩蝶或絳紫煙事件入毒龍窟] --> B[毒術60降伏 馴獸4互動]
  E --> F[移動觸發變異]
  F --> G[確認變異圖鑑及領養狀態]
  G --> H[拾取毒龍蛋]
+  click A href "../romance/miao-caidie" "查看相關攻略" _self
+  click B href "training" "查看相關攻略" _self
+  click C href "dulong" "查看相關攻略" _self
+  click D href "./" "查看相關攻略" _self
+  click E href "dulong" "查看相關攻略" _self
+  click F href "dulong" "查看相關攻略" _self
+  click G href "./" "查看相關攻略" _self
+  click H href "dulong" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [苗彩蝶或絳紫煙事件入毒龍窟](../romance/miao-caidie.md) · [毒術60降伏 馴獸4互動](training.md) · [用不觸發變異的低階毒蟲餵至60](dulong.md) · [先領養普通毒龍 解鎖圖鑑](README.md) · [三隻乙級或一隻甲級毒蟲](dulong.md) · [移動觸發變異](dulong.md) · [確認變異圖鑑及領養狀態](README.md) · [拾取毒龍蛋](dulong.md)
+
 
 **提醒：** 普通型態與變異型態同一生物的兩個圖鑑項，先收普通再變異；不要假設可同時占兩個後山位置。
 

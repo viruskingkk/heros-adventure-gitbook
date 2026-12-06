@@ -17,7 +17,17 @@ A[迷蹤林劉十八捕獵事件] --> B[悟道之地]
  D -->|單挑勝利| F
  D -->|戰敗| X[離開 生命剩1]
  F --> G[馴獸1且關係60 領養]
+  click A href "../characters/liu-shiba" "查看相關攻略" _self
+  click B href "ganglie" "查看相關攻略" _self
+  click C href "ganglie" "查看相關攻略" _self
+  click F href "ganglie" "查看相關攻略" _self
+  click D href "ganglie" "查看相關攻略" _self
+  click X href "ganglie" "查看相關攻略" _self
+  click G href "training" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [迷蹤林劉十八捕獵事件](../characters/liu-shiba.md) · [悟道之地](ganglie.md) · [是否已可直接互動](ganglie.md) · [餵食](ganglie.md) · [安撫或教訓](ganglie.md) · [離開 生命剩1](ganglie.md) · [馴獸1且關係60 領養](training.md)
+
 
 **提醒：** 建議帶十串小漿果避免單挑；高馴獸的直接交涉條件在早期攻略有版本差異，滿級較穩。
 

@@ -12,7 +12,14 @@ flowchart TD
 A[白雲觀門口] --> B[馴獸2]
  B --> C[餵肉至關係60]
  C --> D[領養]
+  click A href "../regions/chuxiang" "查看相關攻略" _self
+  click B href "training" "查看相關攻略" _self
+  click C href "stray-dog" "查看相關攻略" _self
+  click D href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [白雲觀門口](../regions/chuxiang.md) · [馴獸2](training.md) · [餵肉至關係60](stray-dog.md) · [領養](README.md)
+
 
 **提醒：** 可帶給陸劍南辨認，但不是他的愛貓。
 

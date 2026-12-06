@@ -14,7 +14,16 @@ A[珍稀藥引 解鎖竹林] --> B[取甜龍竹筍]
  C --> D[向柳本草復命]
  D --> E[返回竹林 馴獸5]
  E --> F[餵至60 領養]
+  click A href "../regions/flow-southwest" "查看相關攻略" _self
+  click B href "xuanshuang" "查看相關攻略" _self
+  click C href "../regions/flow-southwest" "查看相關攻略" _self
+  click D href "../regions/flow-southwest" "查看相關攻略" _self
+  click E href "training" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [珍稀藥引 解鎖竹林](../regions/flow-southwest.md) · [取甜龍竹筍](xuanshuang.md) · [玄霜及束雲寨戰鬥](../regions/flow-southwest.md) · [向柳本草復命](../regions/flow-southwest.md) · [返回竹林 馴獸5](training.md) · [餵至60 領養](README.md)
+
 
 **提醒：** 與霜牙可同一西南路線依序處理。竹林任務獎勵天罡飛龍杖；裝備或武學分類以實際面板為準。
 

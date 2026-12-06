@@ -18,7 +18,19 @@ A[劍閣後山] --> B{等級35且接劍痴任務}
  D --> F[餵食至60 領養]
  E --> F
  F --> G[帶往長生冢]
+  click A href "../sects/sword-sect" "查看相關攻略" _self
+  click B href "heiyuan" "查看相關攻略" _self
+  click C href "heiyuan" "查看相關攻略" _self
+  click D href "heiyuan" "查看相關攻略" _self
+  click X href "heiyuan" "查看相關攻略" _self
+  click Y href "heiyuan" "查看相關攻略" _self
+  click E href "training" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
+  click G href "../regions/map/daliang/17" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [劍閣後山](../sects/sword-sect.md) · [等級35且接劍痴任務](heiyuan.md) · [選擇](heiyuan.md) · [黑猿關係加30](heiyuan.md) · [永久失去黑猿](heiyuan.md) · [延後](heiyuan.md) · [馴獸4直接互動](training.md) · [餵食至60 領養](README.md) · [帶往長生冢](../regions/map/daliang/17.md)
+
 
 **提醒：** 切勿選消滅；先收黑猿再找白首較方便。
 

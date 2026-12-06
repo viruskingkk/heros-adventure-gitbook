@@ -14,7 +14,16 @@ A[等級35 楚襄英雄像附近] --> B[老妪告知斷魂林]
  C --> D[勝利後到另一角落尋熊]
  D --> E[馴獸3 餵食至60]
  E --> F[領養]
+  click A href "../regions/chuxiang" "查看相關攻略" _self
+  click B href "../regions/map/chuxiang/04" "查看相關攻略" _self
+  click C href "chijing" "查看相關攻略" _self
+  click D href "chijing" "查看相關攻略" _self
+  click E href "training" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [等級35 楚襄英雄像附近](../regions/chuxiang.md) · [老妪告知斷魂林](../regions/map/chuxiang/04.md) · [挑釁棕熊 三連戰](chijing.md) · [勝利後到另一角落尋熊](chijing.md) · [馴獸3 餵食至60](training.md) · [領養](README.md)
+
 
 **提醒：** 棕熊等級67，單挑前先備戰；護主效果需維持距離。
 

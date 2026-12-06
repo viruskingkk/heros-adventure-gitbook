@@ -19,7 +19,18 @@ A[馴獸4 進釋法寺] --> B{時辰}
  F -->|否| G[約四個時辰後再互動]
  G --> B
  F -->|是| H[領養]
+  click A href "../sects/buddhist" "查看相關攻略" _self
+  click B href "lingyuan" "查看相關攻略" _self
+  click C href "lingyuan" "查看相關攻略" _self
+  click D href "lingyuan" "查看相關攻略" _self
+  click E href "../sects/buddhist" "查看相關攻略" _self
+  click F href "lingyuan" "查看相關攻略" _self
+  click G href "lingyuan" "查看相關攻略" _self
+  click H href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [馴獸4 進釋法寺](../sects/buddhist.md) · [時辰](lingyuan.md) · [廣場單挑 勝加10](lingyuan.md) · [伙房給五份香菇包 加10](lingyuan.md) · [藏經樓二樓 佛法50講經 加10](../sects/buddhist.md) · [關係60](lingyuan.md) · [約四個時辰後再互動](lingyuan.md) · [領養](README.md)
+
 
 **提醒：** 不必加入門派，但入門後更方便；辰時早課不能互動。關係達60可請抄戒律，會扣10關係，建議先收服。
 

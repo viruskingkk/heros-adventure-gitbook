@@ -16,7 +16,18 @@ A[萬獸山莊 聖山之難] --> B[白靈山山腳村民對話]
  E --> F[再入白靈山洞 馴獸5]
  F --> G[餵肉至60 領養]
  G --> H[帶霜牙到山腳 玉珠項鏈]
+  click A href "../regions/flow-southwest" "查看相關攻略" _self
+  click B href "../regions/flow-southwest" "查看相關攻略" _self
+  click C href "shuangya" "查看相關攻略" _self
+  click D href "shuangya" "查看相關攻略" _self
+  click E href "../characters/tang-tai-jun" "查看相關攻略" _self
+  click F href "../regions/flow-southwest" "查看相關攻略" _self
+  click G href "./" "查看相關攻略" _self
+  click H href "shuangya" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [萬獸山莊 聖山之難](../regions/flow-southwest.md) · [白靈山山腳村民對話](../regions/flow-southwest.md) · [山洞與柳浮名一行戰鬥](shuangya.md) · [再戰霜牙](shuangya.md) · [返回山莊正殿見唐太君](../characters/tang-tai-jun.md) · [再入白靈山洞 馴獸5](../regions/flow-southwest.md) · [餵肉至60 領養](README.md) · [帶霜牙到山腳 玉珠項鏈](shuangya.md)
+
 
 **提醒：** 保留山神事件及白牟澤前置；霜牙是後期輸出推薦。
 

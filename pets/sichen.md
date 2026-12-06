@@ -14,7 +14,16 @@ A[村長家附近找司晨] --> B[餵米豆或蟲]
  C --> D[領養]
  D --> E[楚襄丁家附近找鬥雞乞丐]
  E --> F[連勝五場 雄雞之威]
+  click A href "../regions/nameless" "查看相關攻略" _self
+  click B href "sichen" "查看相關攻略" _self
+  click C href "sichen" "查看相關攻略" _self
+  click D href "./" "查看相關攻略" _self
+  click E href "../regions/chuxiang" "查看相關攻略" _self
+  click F href "sichen" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [村長家附近找司晨](../regions/nameless.md) · [餵米豆或蟲](sichen.md) · [關係60](sichen.md) · [領養](README.md) · [楚襄丁家附近找鬥雞乞丐](../regions/chuxiang.md) · [連勝五場 雄雞之威](sichen.md)
+
 
 **提醒：** 開局最推薦，無須先升馴獸即可互動；鬥雞前先確認戰力。
 

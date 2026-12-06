@@ -13,7 +13,15 @@ A[西域 解救或捉拿紫天] --> B[解鎖火蟾洞]
  B --> C[毒術60 戰鬥]
  C --> D[馴獸4 以礦物等餵至60]
  D --> E[領養]
+  click A href "fire-toad" "查看相關攻略" _self
+  click B href "../regions/map/western/05" "查看相關攻略" _self
+  click C href "fire-toad" "查看相關攻略" _self
+  click D href "training" "查看相關攻略" _self
+  click E href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [西域 解救或捉拿紫天](fire-toad.md) · [解鎖火蟾洞](../regions/map/western/05.md) · [毒術60 戰鬥](fire-toad.md) · [馴獸4 以礦物等餵至60](training.md) · [領養](README.md)
+
 
 **提醒：** 食譜不是普通昆蟲，前往西域前準備毒術與材料。
 

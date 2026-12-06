@@ -15,7 +15,16 @@ A[忘憂樓後方小院] --> B[餵魚]
  D --> B
  C -->|是| E[虛日鼠獸環]
  E --> F[馴獸2 領養]
+  click A href "../regions/chuxiang" "查看相關攻略" _self
+  click B href "sanhua" "查看相關攻略" _self
+  click C href "sanhua" "查看相關攻略" _self
+  click D href "sanhua" "查看相關攻略" _self
+  click E href "sanhua" "查看相關攻略" _self
+  click F href "training" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [忘憂樓後方小院](../regions/chuxiang.md) · [餵魚](sanhua.md) · [關係達60](sanhua.md) · [等六個時辰再餵](sanhua.md) · [虛日鼠獸環](sanhua.md) · [馴獸2 領養](training.md)
+
 
 **提醒：** 野貓成患初始關係偏低；金鯉魚每次可增加20關係。另有特殊武學事件，細節待查。
 
