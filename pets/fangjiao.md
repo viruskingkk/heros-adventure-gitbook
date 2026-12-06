@@ -13,7 +13,15 @@ A[手機版開局大地圖獎勵] --> B[取得並使用伏牯書]
  B --> C[迷蹤林右側救樵夫]
  C --> D[繼續向右找木牛]
  D --> E[對話關係加60 領養]
+  click A href "../home/" "查看相關攻略" _self
+  click B href "fangjiao" "查看相關攻略" _self
+  click C href "../regions/map/nameless/03" "查看相關攻略" _self
+  click D href "fangjiao" "查看相關攻略" _self
+  click E href "fangjiao" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [手機版開局大地圖獎勵](../home/README.md) · [取得並使用伏牯書](fangjiao.md) · [迷蹤林右側救樵夫](../regions/map/nameless/03.md) · [繼續向右找木牛](fangjiao.md) · [對話關係加60 領養](fangjiao.md)
+
 
 **提醒：** PC版不要為此項反覆找尋；圖鑑名稱以版本顯示為準。
 
