@@ -24,3 +24,7 @@
 **狀態：** 角色收錄來源為區域速查表；加點和家園是編輯推薦，不是唯一解。入隊細節、技能名稱或專屬事件未逐一核實的以來源及遊戲內提示為準。臨時／永久／正式入隊不等於都能入駐家園。
 
 [五維與丹藥](attributes.md) · [角色總覽](README.md) · [區域](../regions/southwest.md) · [武學](../skills/README.md) · [裝備](../equipment/README.md) · [家園](../home/README.md) · [入隊與絕招參考](https://www.gamersky.com/handbook/202608/2188882.shtml) · [Wiki 角色入口](https://heros-adventure-wiki.xd.cn/huobanyujieyuan)
+
+## 女性角色結緣流程
+
+[本角色結緣、關鍵選項與限制](../romance/yu-weier.md) · [全女性角色結緣](../romance/README.md) · [月老祠與三生石](../romance/stones.md)。

@@ -30,3 +30,7 @@
 笑紅塵搭傲江湖、名聲8；十面埋伏可提供破綻，重視內力與出手。
 
 [武學](../skills/music.md) · [武器](../equipment/music.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 女性角色結緣流程
+
+[本角色結緣、關鍵選項與限制](../romance/fu-yaoqin.md) · [全女性角色結緣](../romance/README.md) · [月老祠與三生石](../romance/stones.md)。

@@ -27,3 +27,7 @@
 ## v0.7
 
 25位結緣流程與西南分歧，圖內 Mermaid href 及圖下 Markdown 入口；圖內功能取決於 GitBook 渲染與安全設定，未降低安全等級。外部連結新分頁須在站台 Customize → Configure → External links → In a new tab 設定。依 Wiki CC BY-SA 3.0 及玩家心得整理，未實測。
+
+### 網站導航維護
+
+既有 Mermaid 流程圖新增 href 節點及圖下 Markdown 備用連結；一般站內節點用 `_self`，如新增外部 href 節點則使用 `_blank`。不改動 Mermaid 安全策略。GitBook 的 Configure → External links → In a new tab 為全站外部連結原生設定；Git Sync Markdown 不能保證覆寫此設定，須在管理頁確認。現有 85 個地圖點位已加備用連結，部分節點是同頁或相關章節，而不是尚未建置的獨立任務。

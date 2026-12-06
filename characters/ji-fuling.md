@@ -28,3 +28,7 @@
 ## 邀請入隊流程圖
 
 [重點角色邀請流程](recruit-flow.md) · [區域建議流程](../regions/flows.md)。
+
+## 女性角色結緣流程
+
+[本角色結緣、關鍵選項與限制](../romance/ji-fuling.md) · [全女性角色結緣](../romance/README.md) · [月老祠與三生石](../romance/stones.md)。

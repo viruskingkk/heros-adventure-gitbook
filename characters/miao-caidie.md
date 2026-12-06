@@ -30,3 +30,7 @@
 萬蠱謠配甲簫及乘虛而入，中毒和內力差是重點。
 
 [武學](../skills/music.md) · [武器](../equipment/music.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 女性角色結緣流程
+
+[本角色結緣、關鍵選項與限制](../romance/miao-caidie.md) · [全女性角色結緣](../romance/README.md) · [月老祠與三生石](../romance/stones.md)。

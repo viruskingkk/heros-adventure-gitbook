@@ -15,3 +15,5 @@
 | 霍詩樓、命不凡、霸南天、鐵面人 | 西域或主線勢力 |
 
 此處非全村民／全商人名冊。來源：[伙伴圖鑑](https://heros-adventure-wiki.xd.cn/huobanjieyuan)。[可入隊角色](README.md)。
+
+[丁小姐結緣（不可入隊）](../romance/ding-miss.md) · [女性角色結緣總覽](../romance/README.md)。
