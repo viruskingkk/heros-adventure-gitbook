@@ -30,3 +30,7 @@
 浮華掠影劍偏敏捷；治癒後可跨流派，改流派按武學重選。
 
 [武學](../skills/swords.md) · [武器](../equipment/swords.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 女性角色結緣流程
+
+[本角色結緣、關鍵選項與限制](../romance/ling-mengdie.md) · [全女性角色結緣](../romance/README.md) · [月老祠與三生石](../romance/stones.md)。
