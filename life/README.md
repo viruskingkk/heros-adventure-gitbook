@@ -12,7 +12,15 @@ flowchart TD
  B --> C[餵食與累積經驗]
  C --> D[提高馴獸]
  D --> E[進階寵物]
+  click A href "./" "查看相關攻略" _self
+  click B href "../pets/training" "查看相關攻略" _self
+  click C href "../pets/training" "查看相關攻略" _self
+  click D href "../pets/training" "查看相關攻略" _self
+  click E href "../pets/training" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [劉十八學藝](README.md) · [取得並裝備吊墜](../pets/training.md) · [餵食與累積經驗](../pets/training.md) · [提高馴獸](../pets/training.md) · [進階寵物](../pets/training.md)
+
 
 採礦、伐木、醫術、製造、機關等逐項待查。來源：[能力提升](https://heros-adventure-wiki.xd.cn/nenglitisheng) · [特殊道具](https://heros-adventure.wikidot.com/teshudaoju) · [西南](../regions/southwest.md) · [家園](../home/README.md)。
 

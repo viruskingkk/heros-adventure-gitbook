@@ -24,7 +24,18 @@ flowchart TD
  E -->|勝| F[楚襄城守護者]
  E -->|敗| G[楚襄城破]
  F --> H[浮屠寺前置]
+  click A href "rescue-siege" "查看相關攻略" _self
+  click B href "rescue-siege" "查看相關攻略" _self
+  click C href "rescue-siege" "查看相關攻略" _self
+  click D href "rescue-siege" "查看相關攻略" _self
+  click E href "rescue-siege" "查看相關攻略" _self
+  click F href "rescue-siege" "查看相關攻略" _self
+  click G href "rescue-siege" "查看相關攻略" _self
+  click H href "temple-court" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [行轅大營](rescue-siege.md) · [皇帝存活至出口](rescue-siege.md) · [令箭與獸環](rescue-siege.md) · [圍城](rescue-siege.md) · [守城兩戰](rescue-siege.md) · [楚襄城守護者](rescue-siege.md) · [楚襄城破](rescue-siege.md) · [浮屠寺前置](temple-court.md)
+
 [大理寺](temple-court.md) · [江南怪](../characters/jiangnan.md) · [獸環](../collection/beast-rings.md) · [刀](../equipment/blades.md)。
 
 [主線原始攻略](https://heros-adventure-wiki.xd.cn/zhuxian-gonglue)（CC BY-SA 3.0）；普通、老頭門、葉家軍共通路線，燕軍與九流門專線另查。

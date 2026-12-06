@@ -37,7 +37,19 @@ flowchart TD
  F --> G[鐵面大俠 先完成]
  G --> H[雲開日出 強制結局]
  E --> I[另存檔探索邪線]
+  click A href "qianying" "查看相關攻略" _self
+  click B href "qianying" "查看相關攻略" _self
+  click C href "qianying" "查看相關攻略" _self
+  click D href "qianying" "查看相關攻略" _self
+  click E href "qianying" "查看相關攻略" _self
+  click F href "../main/temple-court" "查看相關攻略" _self
+  click G href "qianying" "查看相關攻略" _self
+  click H href "../main/" "查看相關攻略" _self
+  click I href "qianying" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [鐵面人](qianying.md) · [暗度陳倉](qianying.md) · [楚襄抉擇](qianying.md) · [正線](qianying.md) · [邪線](qianying.md) · [大理寺 重整九流](../main/temple-court.md) · [鐵面大俠 先完成](qianying.md) · [雲開日出 強制結局](../main/README.md) · [另存檔探索邪線](qianying.md)
+
 
 正線大理寺可得鬼金羊、通天伏魔功、萬民掌；鐵面大俠先於雲開日出，避免強制結局。邪線詳細路徑尚待逐段校訂。
 

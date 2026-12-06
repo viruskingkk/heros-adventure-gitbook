@@ -22,7 +22,19 @@ flowchart TD
  F -->|是| G{洛天雄存活?}
  G -->|是| H[神捕門領棍法]
  G -->|否| I[釋法寺領棍法]
+  click A href "qingfeng" "查看相關攻略" _self
+  click B href "../characters/tang-tai-jun" "查看相關攻略" _self
+  click C href "qingfeng" "查看相關攻略" _self
+  click D href "../characters/luo-tianxiong" "查看相關攻略" _self
+  click E href "qingfeng" "查看相關攻略" _self
+  click F href "../characters/liu-fuming" "查看相關攻略" _self
+  click G href "../characters/luo-tianxiong" "查看相關攻略" _self
+  click H href "qingfeng" "查看相關攻略" _self
+  click I href "qingfeng" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [白牟澤戰後](qingfeng.md) · [唐太君康復且已知梅山道?](../characters/tang-tai-jun.md) · [通常張立被帶走](qingfeng.md) · [洛天雄或華嚴存活?](../characters/luo-tianxiong.md) · [張立死亡](qingfeng.md) · [柳浮名存活?](../characters/liu-fuming.md) · [洛天雄存活?](../characters/luo-tianxiong.md) · [神捕門領棍法](qingfeng.md) · [釋法寺領棍法](qingfeng.md)
+
 
 此圖為條件摘要；若多個死亡條件重疊，查原始攻略。三個選項並非直接決定張立生死。若要拿清風裂雲棍，提前完成[萬獸山莊](../regions/southwest.md)，回正殿見康復的唐太君，並[解鎖梅山道](../regions/southeast.md)。保留柳浮名、洛天雄等人物。
 

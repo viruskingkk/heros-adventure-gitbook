@@ -39,7 +39,22 @@ flowchart TD
  D --> I[福緣 正房]
  D --> J[結緣 華清泉]
  K[寵物] --> L[後山]
+  click A href "../characters/" "查看相關攻略" _self
+  click B href "./" "查看相關攻略" _self
+  click C href "./" "查看相關攻略" _self
+  click D href "./" "查看相關攻略" _self
+  click E href "./" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
+  click G href "./" "查看相關攻略" _self
+  click H href "./" "查看相關攻略" _self
+  click I href "./" "查看相關攻略" _self
+  click J href "../romance/" "查看相關攻略" _self
+  click K href "../pets/training" "查看相關攻略" _self
+  click L href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [可安置角色](../characters/README.md) · [主隊或任務需要?](README.md) · [保留出戰或待命](README.md) · [設施屬性與羈絆](README.md) · [臂力 天工坊](README.md) · [悟性 悟道碑林](README.md) · [名聲 珍寶閣](README.md) · [體質 藥膳房](README.md) · [福緣 正房](README.md) · [結緣 華清泉](../romance/README.md) · [寵物](../pets/training.md) · [後山](README.md)
+
 
 [逐人家園候選](../characters/README.md) · [五維](../characters/attributes.md) · [羈絆與配置參考](https://heros-adventure-wiki.xd.cn/jiayuan) · [官方正式版家園介紹](https://forum.gamer.com.tw/C.php?bsn=76900&snA=777)。推薦為可調整方案，不保證未滿級設施達到250。
 

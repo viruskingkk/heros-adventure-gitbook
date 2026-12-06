@@ -19,7 +19,17 @@ flowchart TD
  F --> D
  C --> G[培養與家園配置]
  D --> G
+  click A href "./" "查看相關攻略" _self
+  click B href "regions/flows" "查看相關攻略" _self
+  click C href "characters/" "查看相關攻略" _self
+  click D href "skills/" "查看相關攻略" _self
+  click E href "./" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
+  click G href "home/" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [首頁](README.md) · [區域與任務](regions/flows.md) · [角色圖鑑](characters/README.md) · [裝備與武學](skills/README.md) · [劇情選擇](README.md) · [結果與獎勵](README.md) · [培養與家園配置](home/README.md)
+
 
 **最優先提醒**：[白牟澤分歧](dlc/qingfeng.md) 之前先檢查唐太君和東南地區；[葉銀瓶判案](quests/verdict.md) 判錯會影響入隊。各項養成推薦為編輯建議，不等於遊戲固定效果。見[查核規範](meta/README.md)。
 

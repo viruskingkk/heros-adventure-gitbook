@@ -11,7 +11,18 @@ flowchart TD
  E --> F[失敗：入隊受阻]
  A --> G[逼供分支]
  G --> H[可能成功或致死]
+  click A href "verdict" "查看相關攻略" _self
+  click B href "verdict" "查看相關攻略" _self
+  click C href "verdict" "查看相關攻略" _self
+  click D href "verdict" "查看相關攻略" _self
+  click E href "verdict" "查看相關攻略" _self
+  click F href "missables" "查看相關攻略" _self
+  click G href "verdict" "查看相關攻略" _self
+  click H href "verdict" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [大梁衙門](verdict.md) · [兩人賽跑](verdict.md) · [指認李毛蛋](verdict.md) · [正確判案](verdict.md) · [直接指認或錯指](verdict.md) · [失敗：入隊受阻](missables.md) · [逼供分支](verdict.md) · [可能成功或致死](verdict.md)
+
 
 | 選擇 | 結果 |
 |---|---|

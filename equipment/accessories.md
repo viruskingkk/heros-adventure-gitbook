@@ -28,5 +28,15 @@ flowchart TD
  D --> E[製作5級及配方或慎先生協助]
  E --> F[傳國玉璽]
  F --> G[君臨天下前置之一]
+  click A href "accessories" "查看相關攻略" _self
+  click D href "accessories" "查看相關攻略" _self
+  click B href "accessories" "查看相關攻略" _self
+  click C href "accessories" "查看相關攻略" _self
+  click E href "accessories" "查看相關攻略" _self
+  click F href "accessories" "查看相關攻略" _self
+  click G href "accessories" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [燕軍大營 天穹之印](accessories.md) · [集齊三印](accessories.md) · [開化塔頂層 蒼生之印](accessories.md) · [九黎神像後 社稷之印](accessories.md) · [製作5級及配方或慎先生協助](accessories.md) · [傳國玉璽](accessories.md) · [君臨天下前置之一](accessories.md)
+
 [獸環](../collection/beast-rings.md) · [終局](../main/final-conflicts.md)。來源：[裝備](https://heros-adventure-wiki.xd.cn/equipments)、[配方](https://heros-adventure-wiki.xd.cn/peifangdaquan)、[飾品攻略](https://wap.gamersky.com/gl/Content-2189342.html)。

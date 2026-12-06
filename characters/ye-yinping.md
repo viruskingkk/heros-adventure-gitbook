@@ -8,7 +8,15 @@ flowchart TD
  B[霖安成功追凶] --> D
  C[楚襄英雄會奪冠並打贏葉銀瓶] --> D
  D --> E[葉鵬舉同意入隊]
+  click A href "../quests/verdict" "查看相關攻略" _self
+  click D href "ye-yinping" "查看相關攻略" _self
+  click B href "ye-yinping" "查看相關攻略" _self
+  click C href "ye-yinping" "查看相關攻略" _self
+  click E href "ye-yinping" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [大梁正確判案](../quests/verdict.md) · [葉家軍](ye-yinping.md) · [霖安成功追凶](ye-yinping.md) · [楚襄英雄會奪冠並打贏葉銀瓶](ye-yinping.md) · [葉鵬舉同意入隊](ye-yinping.md)
+
 
 任一事件失敗可能永久禁足。入隊後葉鵬舉指點成功可領悟直搗黃龍。
 

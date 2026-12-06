@@ -35,6 +35,17 @@ flowchart TD
  E --> H
  F --> H
  G --> H
+  click A href "./" "查看相關攻略" _self
+  click B href "../skills/" "查看相關攻略" _self
+  click C href "attributes" "查看相關攻略" _self
+  click D href "attributes" "查看相關攻略" _self
+  click E href "attributes" "查看相關攻略" _self
+  click F href "attributes" "查看相關攻略" _self
+  click G href "attributes" "查看相關攻略" _self
+  click H href "attributes" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [加入新隊友](README.md) · [確認專屬特性與原生武學](../skills/README.md) · [主要任務](attributes.md) · [臂力優先](attributes.md) · [敏捷優先](attributes.md) · [體質優先](attributes.md) · [設施對應基礎五維](attributes.md) · [先練基礎再決定丹藥](attributes.md)
+
 
 [Wiki 五維](https://heros-adventure-wiki.xd.cn/wuweitisheng) · [巴哈五維指南](https://forum.gamer.com.tw/C.php?bsn=76900&snA=633) · [巴哈開局培養](https://forum.gamer.com.tw/C.php?bsn=76900&snA=1597) · [全角色](README.md) · [家園](../home/README.md)。
