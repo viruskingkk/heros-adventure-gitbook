@@ -19,7 +19,23 @@ A[無名地區] --> B[楚襄城]
  J --> L
  K --> L
  L --> M[結局與多周目]
+  click A href "flows" "查看相關攻略" _self
+  click B href "chuxiang" "查看相關攻略" _self
+  click C href "daliang" "查看相關攻略" _self
+  click D href "linan" "查看相關攻略" _self
+  click E href "flow-southwest" "查看相關攻略" _self
+  click F href "flows" "查看相關攻略" _self
+  click G href "flow-southeast" "查看相關攻略" _self
+  click H href "../sects/ye-army" "查看相關攻略" _self
+  click I href "flows" "查看相關攻略" _self
+  click J href "flow-yanyun" "查看相關攻略" _self
+  click K href "flow-western" "查看相關攻略" _self
+  click L href "../main/" "查看相關攻略" _self
+  click M href "../main/" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [無名地區](flows.md) · [楚襄城](chuxiang.md) · [大梁城 家園](daliang.md) · [霖安城](linan.md) · [西南 萬獸山莊](flow-southwest.md) · [東南路線選擇](flows.md) · [聲名狼藉](flow-southeast.md) · [索要軍餉後五日](../sects/ye-army.md) · [東南探索](flows.md) · [等級55 名聲5 燕雲](flow-yanyun.md) · [等級60 西域](flow-western.md) · [重大主線及DLC前核對漏收集](../main/README.md) · [結局與多周目](../main/README.md)
+
 
 - [無名地區：開局、破廟、村莊、迷蹤林](flow-nameless.md)
 - [襄樊：楚襄城、髒街、軍糧與英雄會](flow-chuxiang.md)

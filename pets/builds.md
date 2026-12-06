@@ -36,7 +36,18 @@ A[已領養寵物] --> B{是否主力出戰}
  F --> G[寵物攻防生命最高加50%]
  C --> H[依隊伍需求換寵]
  H --> D
+  click A href "./" "查看相關攻略" _self
+  click B href "builds" "查看相關攻略" _self
+  click C href "builds" "查看相關攻略" _self
+  click D href "../home/" "查看相關攻略" _self
+  click E href "builds" "查看相關攻略" _self
+  click F href "builds" "查看相關攻略" _self
+  click G href "./" "查看相關攻略" _self
+  click H href "builds" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [已領養寵物](README.md) · [是否主力出戰](builds.md) · [隨隊](builds.md) · [透過家園編隊 安置後山](../home/README.md) · [每隻25進度](builds.md) · [十隻滿250進度](builds.md) · [寵物攻防生命最高加50%](README.md) · [依隊伍需求換寵](builds.md)
+
 
 
 未開家園時，放生通常會回原地，特殊劇情寵物請先留檔；家園後可改由編隊換寵。毒龍變異前後不能直接視為兩隻。治療介面的藥物提升與寵物裝備以實際面板確認。

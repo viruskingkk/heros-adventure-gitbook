@@ -10,7 +10,19 @@ A[司晨 無門檻餵食] --> B[劉十八學藝]
  F --> G[萬獸山莊或典籍]
  G --> H[馴獸4至5]
  H --> I[高階寵物與第四技能]
+  click A href "training" "查看相關攻略" _self
+  click B href "../characters/liu-shiba" "查看相關攻略" _self
+  click C href "training" "查看相關攻略" _self
+  click D href "training" "查看相關攻略" _self
+  click E href "../equipment/" "查看相關攻略" _self
+  click F href "training" "查看相關攻略" _self
+  click G href "../regions/flow-southwest" "查看相關攻略" _self
+  click H href "training" "查看相關攻略" _self
+  click I href "./" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [司晨 無門檻餵食](training.md) · [劉十八學藝](../characters/liu-shiba.md) · [楚襄客棧打聽女流66](training.md) · [城門車夫 奇特的吊墜](training.md) · [裝備後餵食及請教](../equipment/README.md) · [馴獸2至3](training.md) · [萬獸山莊或典籍](../regions/flow-southwest.md) · [馴獸4至5](training.md) · [高階寵物與第四技能](README.md)
+
 
 
 ## 經驗來源

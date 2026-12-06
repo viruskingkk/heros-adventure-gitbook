@@ -18,7 +18,22 @@ A[找到目標寵物] --> B{是否特殊劇情領養}
  I -->|否| K[隨隊]
  J --> K
  K --> L[培養 交通 戰鬥 後山]
+  click A href "./" "查看相關攻略" _self
+  click B href "./" "查看相關攻略" _self
+  click C href "./" "查看相關攻略" _self
+  click D href "training" "查看相關攻略" _self
+  click E href "./" "查看相關攻略" _self
+  click F href "./" "查看相關攻略" _self
+  click G href "./" "查看相關攻略" _self
+  click H href "./" "查看相關攻略" _self
+  click I href "./" "查看相關攻略" _self
+  click J href "../home/" "查看相關攻略" _self
+  click K href "./" "查看相關攻略" _self
+  click L href "../home/" "查看相關攻略" _self
 ```
+
+**節點攻略（備用連結）：** [找到目標寵物](README.md) · [是否特殊劇情領養](README.md) · [完成指定事件](README.md) · [確認馴獸與前置戰鬥](training.md) · [餵合適食物](README.md) · [關係60](README.md) · [等飽食下降或補事件](README.md) · [領養](README.md) · [已有隨隊寵物](README.md) · [安置家園或依遊戲提示放生再換](../home/README.md) · [隨隊](README.md) · [培養 交通 戰鬥 後山](../home/README.md)
+
 
 
 | 寵物 | 地點 | 馴獸／前置 | 食物 | 用途 |
