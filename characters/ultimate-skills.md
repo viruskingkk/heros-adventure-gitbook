@@ -22,7 +22,7 @@
 | [牛二](niu-er.md) | 飛腿揚沙（原生） | 單挑牛二獲勝後邀入隊，檢查絕招。 | 可致盲。 |
 | [李三](li-san.md) | 投石問路（原生） | 付錢邀請李三後檢查絕招。 | 暗器差影響內傷。 |
 | [李樂雅](li-leya.md) | 資料未列專屬絕招 | 解決追殺後入隊；2026隊友彙整未列專屬絕招。 | 以遊戲面板為準。 |
-| [絳紫煙](jiang-ziyan.md) | 酥筋化骨香（劇情）；相濡以沫（結緣） | 帶絳紫煙在襄樊大地圖移動，擊敗三次九黎追殺。 | 最後一戰注意軟筋散；苗彩蝶試毒另有取捨。 |
+| [絳紫煙](jiang-ziyan.md) | 七息斷魂霧（原生）；酥筋化骨香（劇情）；相濡以沫（結緣） | 帶絳紫煙在襄樊大地圖移動，擊敗三次九黎追殺；結緣另走月老祠三生石。 | 最後一戰注意軟筋散；苗彩蝶試毒另有取捨。 |
 | [楊幺兒](yang-yaoer.md) | 梨花奧義（武學） | 讓楊幺兒本人將梨花槍法修至滿重。 | 楊家牌位與破廟地窖取得槍法。 |
 | [江南怪](jiangnan.md) | 銅錘灌頂（原生） | 完成癩皮狗事件入隊後檢查絕招。 | 臥榻之側可能敵對。 |
 | [邋遢張](lata-zhang.md) | 太極十三式（原生） | 尋人及單挑事件後入隊檢查。 | 主角另走道玄宗任務。 |
@@ -30,7 +30,7 @@
 | [重陽子](chongyangzi.md) | 一劍破蒼穹（原生） | 依掌門入隊途徑邀請後檢查。 | 主角另走道玄宗三教鎮魔。 |
 | [葉雲](ye-yun.md) | 資料未列專屬絕招 | 2026隊友彙整絕招欄為空。 | 武穆秘典是內功，不是絕招。 |
 | [葉銀瓶](ye-yinping.md) | 穿雲一槍（原生）；直搗黃龍（劇情）；海角天涯（結緣） | 完成三城事件，入隊後戰勝葉鵬舉指導戰；主角悟性≥10可另習直搗黃龍。 | 判案、捉賊先存檔。 |
-| [韓紅玉](han-hongyu.md) | 山盟海誓（結緣） | 虎威鏢局運鏢、尋父、燕軍大營復仇後帶她離開觸發結緣。 | 救駕前先向宣和皇帝問父親下落。 |
+| [韓紅玉](han-hongyu.md) | 海誓山盟（結緣） | 虎威鏢局解圍後向宣和皇帝打聽父親死因，帶韓紅玉在林中空地與蕭元霸對話並擊殺，離開觸發結緣；其他地點擊殺後可向她報告。 | 救駕前先打聽；與蕭元霸收集互斥。 |
 | [孔一刀](kong-yidao.md) | 一刀絕塵（原生） | 青風寨完成考驗、為富不仁、結拜後入隊，檢查絕招。 | 單刀直入是DLC特性；主角另走青風寨任務。 |
 | [啞琴](ya-qin.md) | 白首相隨（結緣） | 儒聖館入隊後關係100，單獨帶去月老祠用三生石。 | 長生冢復命前先邀入隊。 |
 | [殘棋](can-qi.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
@@ -42,7 +42,7 @@
 | [蔡攸之](cai-youzhi.md) | 儒門春秋（原生） | 關係≥60觸發四賢風流陣，子時闖陣勝利後邀入隊。 | 禮節影響絕招集氣削減。 |
 | [癩頭癲](laitoudian.md) | 伸腿瞪眼丸（原生） | 入隊後檢查絕招欄。 | 非主角秘籍。 |
 | [慧元](huiyuan.md) | 菩提金身（原生） | 依掌門入隊途徑邀請後檢查。 | 主角另走釋法寺門派任務。 |
-| [華嚴](hua-yan.md) | 待核實 | 尚未核實名稱與條件。 | 不推定為無絕招。 |
+| [華嚴](hua-yan.md) | 待核實 | 免費DLC5白牟澤後到釋法寺塔林完成入隊；Wiki未提供確定的絕招名稱。 | 不要為完顏亮佛經事件殺華嚴。 |
 | [洛千雪](luo-qianxue.md) | 劍影紛紛（劇情）；珠聯璧合（結緣） | 在隊觸發9次遊歷：燕子窩、亂葬崗、珠光寶氣樓、太學館、群芳館、楚襄英雄像、髒街、將軍府、流民營；破廟依開局選擇。 | 退門前結緣或放家園；燕子窩滅門危機帶她在隊。 |
 | [洛天雄](luo-tianxiong.md) | 天羅地網（原生） | 神捕門滅門危機保護洛天雄，入隊後檢查。 | 主角另由小試牛刀獲得。 |
 | [裘之墨](qiu-zhimo.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
@@ -67,7 +67,7 @@
 | [獨孤劍一](dugu-jianyi.md) | 一劍破萬法（劇情） | 完成獨孤劍一心願及霖安擂台事件。 | 問路蓬萊另有五維強化。 |
 | [歐冶恒](ouye-heng.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
 | [劍痴](jianchi.md) | 萬劍歸宗（原生） | 依掌門入隊條件邀請後檢查。 | 主角另查劍閣任務。 |
-| [諸葛神機](zhuge-shenji.md) | 待核實 | 尚未核實名稱與條件。 | 不推定為無絕招。 |
+| [諸葛神機](zhuge-shenji.md) | 儒門春秋（原生） | 九江水寨叛亂支持諸葛神機後邀入隊，檢查絕招。 | 與定海棠收集分歧互斥。 |
 | [定海棠](ding-haitang.md) | 碧海青天（結緣） | 完成海棠之約、救治海棠等前置，正式入隊後單獨至月老祠用三生石。 | 康王登基前；水寨分歧可能離隊。 |
 | [定風波](ding-fengbo.md) | 濁浪排空（原生） | 依掌門入隊途徑邀請後檢查。 | 主角另走水寨使者任務。 |
 | [方小白](fang-xiaobai.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
@@ -87,11 +87,11 @@
 | [神鷹大俠](shenying.md) | 羽吹雪（原生） | 聖山之難後上山救神鷹大俠並邀入隊。 | 入隊查看絕招。 |
 | [鳳璇璣](feng-xuanji.md) | 流光溢彩（原生）；鴛儔鳳侶（結緣） | 西域陣營事件、帶回燕羅沖，強闖方啸天閉關處後好感≥60且存活。 | 先完成燕羅沖事件。 |
 | [燕羅沖](yan-luochong.md) | 一刀破空（原生） | 探查砂炎洞、馳援長安客棧、金絲鳳釵等入隊事件。 | 先帶回聖火宗。 |
-| [顧清揚](gu-qingyang.md) | 待核實 | 尚未核實名稱與條件。 | 不推定為無絕招。 |
+| [顧清揚](gu-qingyang.md) | 風雲一劍（原生） | 聖火宗路線協助顧清揚成為副宗主後入隊。 | 闖方啸天閉關處可能死亡。 |
 | [任中橫](ren-zhongheng.md) | 驚天駭地（原生） | 西域陣營分支入隊後檢查。 | 與海棠秋等分歧互斥。 |
 | [紫天](zi-tian.md) | 連環千打（原生） | 冷皮幫解救紫天等事件入隊後檢查。 | 確認陣營分歧。 |
 | [時文修](shi-wenxiu.md) | 平地驚雷（原生） | 長安客棧與冷皮幫入隊後檢查。 | 先救援及療傷。 |
-| [何德諾](he-denuo.md) | 待核實 | 尚未核實名稱與條件。 | 不推定為無絕招。 |
+| [何德諾](he-denuo.md) | 火蟾燎原（原生） | 冷皮幫線，子時至丑時炎城酒館喝酒4次，第4次不認同並戰勝他；火蟾蜍事件後存活可邀。 | 未完成喝酒分支可能死亡。 |
 | [海棠秋](haitang-qiu.md) | 情繞天涯（結緣） | 復仇入隊後關係100，單獨帶去月老祠用三生石。 | 擊殺顧清揚與角色收集互斥。 |
 | [孫行者](sun-xingzhe.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
 | [廖月龍](liao-yuelong.md) | 資料未列專屬絕招 | 2026隊友彙整的專屬絕招欄為空，未確認另有領悟事件。 | 以遊戲面板為準。 |
@@ -121,4 +121,4 @@ flowchart TD
 
 [主角絕招](../skills/internal.md) · [結緣總覽](../romance/README.md) · [入隊流程](recruit-flow.md) · [漏收集](../quests/missables.md)
 
-來源：[Wiki角色圖鑑](https://heros-adventure-wiki.xd.cn/huobanyujieyuan) · [2026隊友絕招彙整](https://www.gamersky.com/handbook/202608/2188882.shtml) · [武功取得](https://jis520.com/article-1654-1.html) · [主角絕招](https://heros-adventure-wiki.xd.cn/wuxueliupai) · [神捕門](https://heros-adventure-wiki.xd.cn/shenbumen) · [燕子窩](https://heros-adventure-wiki.xd.cn/yanziwo) · [DLC2](https://heros-adventure-wiki.xd.cn/dlc2-gonglue)。外部連結開新頁依GitBook全站設定。
+來源：[Wiki角色圖鑑](https://heros-adventure-wiki.xd.cn/huobanyujieyuan) · [2026隊友絕招彙整](https://www.gamersky.com/handbook/202608/2188882.shtml) · [武功取得](https://jis520.com/article-1654-1.html) · [主角絕招](https://heros-adventure-wiki.xd.cn/wuxueliupai) · [神捕門](https://heros-adventure-wiki.xd.cn/shenbumen) · [燕子窩](https://heros-adventure-wiki.xd.cn/yanziwo) · [DLC2](https://heros-adventure-wiki.xd.cn/dlc2-gonglue)。補充來源：[花四娘](https://heros-adventure-wiki.xd.cn/npc%3A10088) · [包打聽](https://heros-adventure-wiki.xd.cn/npc%3A10089) · [完顏亮](https://heros-adventure-wiki.xd.cn/npc%3A10032) · [韓紅玉](https://heros-adventure-wiki.xd.cn/npc%3A10042) · [蔡攸之](https://heros-adventure-wiki.xd.cn/npc%3A10016) · [諸葛神機](https://heros-adventure-wiki.xd.cn/npc%3A10035) · [何德諾](https://heros-adventure-wiki.xd.cn/npc%3A10097) · [顧清揚](https://heros-adventure-wiki.xd.cn/npc%3A10103) · [華嚴](https://heros-adventure-wiki.xd.cn/npc%3A10021) · [曼陀羅](https://heros-adventure-wiki.xd.cn/npc%3A10019) · [海棠秋](https://heros-adventure-wiki.xd.cn/npc%3A10098) · [月詠櫻羽](https://heros-adventure-wiki.xd.cn/npc%3A10046)。外部連結開新頁依GitBook全站設定。
