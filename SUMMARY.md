@@ -126,6 +126,7 @@
   * [西域地區](regions/western.md)
   * [燕雲地區](regions/yanyun.md)
 * [角色收集與培養](characters/README.md)
+  * [角色專屬絕招取得大全](characters/ultimate-skills.md)
   * [角色邀請入隊流程圖](characters/recruit-flow.md)
   * [五維加點](characters/attributes.md)
   * [入隊限制與互斥](characters/recruitment.md)

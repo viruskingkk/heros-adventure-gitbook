@@ -19,3 +19,5 @@
 絕招：萬劍歸宗（劍閣任務）、直搗黃龍（葉銀瓶）、梨花奧義（楊幺兒）。武學練滿後依碑林規則拓印；倩影萍蹤 DLC 有自創融合，先確認面板。
 
 [五維](../characters/attributes.md) · [家園](../home/README.md) · [大理寺](../main/temple-court.md)。來源：[功法圖鑑](https://heros-adventure-wiki.xd.cn/martial-arts)、[內功取得](https://www.gamersky.com/handbook/202311/1673590_12.shtml)。
+
+[85位角色專屬絕招與取得方法](../characters/ultimate-skills.md)：原生、劇情、武學、結緣及不可逆分支。

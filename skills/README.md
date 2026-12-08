@@ -27,3 +27,5 @@
 - [短兵匕首扇筆取得與養成](short.md)
 - [音律琴簫琵琶取得與養成](music.md)
 - [內功與絕招](internal.md)
+
+[85位角色專屬絕招與取得方法](../characters/ultimate-skills.md)：原生、劇情、武學、結緣及不可逆分支。

@@ -2,7 +2,7 @@
 
 **v0.3：依 Wiki 可入隊速查表建置 85 位獨立角色頁。** 本索引包含特殊入隊及 DLC 角色；不是同一周目全可入隊。角色主次屬性是編輯建議，精確入隊、絕招及專屬五維逐項確認。
 
-[五維加點與重置](attributes.md) · [不可逆及互斥](recruitment.md) · [劇情 NPC](npc.md) · [家園](../home/README.md)
+[角色專屬絕招取得大全](ultimate-skills.md) · [五維加點與重置](attributes.md) · [不可逆及互斥](recruitment.md) · [劇情 NPC](npc.md) · [家園](../home/README.md)
 
 ## 無名地區
 

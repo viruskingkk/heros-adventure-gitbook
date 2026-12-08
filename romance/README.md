@@ -61,3 +61,5 @@ flowchart TD
 曼陀羅先結緣（專屬技能）；神捕門先於燕子窩。康王登基前處理福箐、定海棠、嚴如蕊；齊王登基及燕軍滅亡前處理紀茯苓；救駕前先完成韓紅玉和一枝花的前置；月詠櫻羽先遊大梁再取社稷之印，不提前合成玉璽。西南四人有多條可行路徑但**不能同時保證所有強化和獨有武學**，請先看[妙音坊與九黎分歧](southwest.md)。
 
 [三生石](stones.md) · [角色培養](../characters/README.md) · [任務漏收集](../quests/missables.md) · [家園](../home/README.md)。來源：[Wiki](https://heros-adventure-wiki.xd.cn/jieyuan)（CC BY-SA 3.0）、[2026全結緣路線](https://www.gamersky.com/handbook/202608/2189630.shtml)。
+
+[85位角色專屬絕招與取得方法](../characters/ultimate-skills.md)：原生、劇情、武學、結緣及不可逆分支。
