@@ -30,3 +30,13 @@
 虎嘯穿雲槍偏臂力，乙級長兵；先看武器裝備門檻。
 
 [武學](../skills/polearms.md) · [武器](../equipment/polearms.md) · [內功](../skills/internal.md) · [不可逆劇情](../quests/missables.md)。
+
+## 專屬絕招與取得方法
+
+| 絕招／狀態 | 取得方法 |
+|---|---|
+| 叱咤一槍（原生） | 中州渡口事件完成入隊後檢查。 |
+
+**注意：** 入燕軍前完成。
+
+[全角色絕招速查及來源](ultimate-skills.md)。
